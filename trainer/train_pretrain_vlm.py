@@ -29,6 +29,8 @@ def train_epoch(epoch, loader, iters, start_step=0, wandb=None):
         Y = Y.to(args.device)
         loss_mask = loss_mask.to(args.device)
         pixel_values = pixel_values.to(args.device)
+        # print(f'X shape: {X.shape}, Y shape: {Y.shape}, loss_mask shape: {loss_mask.shape}, pixel_values shape: {pixel_values.shape}')
+        # exit(0)
         lr = get_lr(epoch * iters + step, args.epochs * iters, args.learning_rate)
         for param_group in optimizer.param_groups:
             param_group['lr'] = lr
@@ -36,9 +38,11 @@ def train_epoch(epoch, loader, iters, start_step=0, wandb=None):
         with autocast_ctx:
             res = model(X, pixel_values=pixel_values)
             loss = loss_fct(
-                res.logits.view(-1, res.logits.size(-1)),
-                Y.view(-1)
+                res.logits.view(-1, res.logits.size(-1)),  # [B*S, vocab_size]
+                Y.view(-1)  # [B*S]
             ).view(Y.size())
+            # print(f'loss shape: {loss.shape}')  # loss shape: torch.Size([16, 639])
+            # exit(0)
 
             loss = (loss * loss_mask).sum() / loss_mask.sum()
             loss += res.aux_loss

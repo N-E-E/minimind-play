@@ -91,7 +91,7 @@ class MiniMindVLM(MiniMindForCausalLM):
 
         image_indices = find_indices(tokens, self.params.image_ids)
         if vision_tensors is not None and image_indices:
-            vision_proj = self.vision_proj(vision_tensors)
+            vision_proj = self.vision_proj(vision_tensors)  # output last dim = 512
             if len(vision_proj.shape) == 3:
                 vision_proj = vision_proj.unsqueeze(0)
             new_h = []
@@ -118,15 +118,18 @@ class MiniMindVLM(MiniMindForCausalLM):
                 logits_to_keep: Union[int, torch.Tensor] = 0,
                 pixel_values: Optional[torch.FloatTensor] = None,
                 **args):
-        batch_size, seq_length = input_ids.shape
+        batch_size, seq_length = input_ids.shape  # [16, 639]
         if hasattr(past_key_values, 'layers'): past_key_values = None
         past_key_values = past_key_values or [None] * len(self.model.layers)
+        # print(past_key_values)
         start_pos = past_key_values[0][0].shape[1] if past_key_values[0] is not None else 0
+        # print(f'start_pos: {start_pos}')  # start_pos: 0
 
         hidden_states = self.model.dropout(self.model.embed_tokens(input_ids))
+        # print(f'Initial hidden_states.shape: {hidden_states.shape}')  # [16, 639, 512]
 
         if pixel_values is not None and start_pos == 0:
-            if len(pixel_values.shape) == 6:
+            if len(pixel_values.shape) == 6:  # [16, 1, 1, 3, 224, 224]
                 pixel_values = pixel_values.squeeze(2)
             bs, num, c, im_h, im_w = pixel_values.shape
             stack_dim = 1 if bs > 1 else 0
@@ -134,9 +137,10 @@ class MiniMindVLM(MiniMindForCausalLM):
                 MiniMindVLM.get_image_embeddings(pixel_values[:, i, :, :, :], self.vision_encoder)
                 for i in range(num)
             ], dim=stack_dim)
+            # print(f'vision_tensors.shape: {vision_tensors.shape}')  # [16, 1, 196, 768]
             hidden_states = self.count_vision_proj(tokens=input_ids, h=hidden_states, vision_tensors=vision_tensors,
                                                    seqlen=input_ids.shape[1])
-
+            # print(f'After vision_proj hidden_states.shape: {hidden_states.shape}')  # [16, 639, 512]
         position_embeddings = (
             self.model.freqs_cos[start_pos:start_pos + seq_length],
             self.model.freqs_sin[start_pos:start_pos + seq_length]
@@ -161,7 +165,10 @@ class MiniMindVLM(MiniMindForCausalLM):
             if isinstance(layer.mlp, MOEFeedForward)
         )
         slice_indices = slice(-logits_to_keep, None) if isinstance(logits_to_keep, int) else logits_to_keep
+        # print(f'slice_indices: {slice_indices}')  # slice_indices: slice(0, None, None)
         logits = self.lm_head(hidden_states[:, slice_indices, :])
+        # print(f'logits.shape: {logits.shape}')  # [16, 639, vocab_size]
         output = CausalLMOutputWithPast(logits=logits, past_key_values=presents, hidden_states=hidden_states)
+        # print(f'output: {output}')
         output.aux_loss = aux_loss
         return output

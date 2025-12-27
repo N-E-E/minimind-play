@@ -202,6 +202,7 @@ class Attention(nn.Module):
                 diagonal=1
             ).unsqueeze(0).unsqueeze(0)  # scores+mask
 
+            # TODO: what is attention mask?
             if attention_mask is not None:
                 extended_attention_mask = attention_mask.unsqueeze(1).unsqueeze(2)
                 extended_attention_mask = (1.0 - extended_attention_mask) * -1e9

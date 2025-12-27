@@ -58,9 +58,15 @@ def main():
             inputs_text = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
             inputs = tokenizer(inputs_text, return_tensors="pt", truncation=True).to(args.device)
             
+            # print(inputs.keys())
+            # print(inputs["input_ids"].shape, inputs["attention_mask"].shape)
+            # print(inputs["attention_mask"][0].unique())
+            # exit(0)
+            
             print(f'[图像]: {image_file}')
-            print(f'👶: {prompt.replace('\n', '\\n')}')
-            print('🤖️: ', end='')
+            prompt_display = prompt.replace('\n', '\\n')
+            print(f"human: {prompt_display}")
+            print('robot: ', end='')
             model.generate(
                 inputs=inputs["input_ids"], attention_mask=inputs["attention_mask"],
                 max_new_tokens=args.max_new_tokens, do_sample=True, streamer=streamer,

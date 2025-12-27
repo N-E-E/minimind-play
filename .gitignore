@@ -3,3 +3,9 @@ out
 website/
 docs-minimind-v/
 测试.py
+pretrain_images/
+sft_images/
+*.jsonl
+vision_model/
+__pycache__
+checkpoints/

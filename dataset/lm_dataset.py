@@ -79,6 +79,9 @@ class VLMDataset(Dataset):
         for image_name in image_paths.split(','):
             image_name = image_name.strip()
             image = Image.open(f'{self.images_path}/{image_name}')
+            # 查看原始图像尺寸
+            # print(f'Loading image: {image_name}, size: {image.size}')
+            # exit(0)
             image_tensor = MiniMindVLM.image2tensor(image, self.preprocess)
             image_tensors.append(image_tensor)
         image_tensors = torch.stack(image_tensors, dim=0)
