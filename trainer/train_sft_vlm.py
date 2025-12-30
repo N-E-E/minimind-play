@@ -6,6 +6,7 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 import argparse
 import time
+import json
 import warnings
 import torch
 import torch.distributed as dist
@@ -14,11 +15,122 @@ from torch import optim, nn
 from torch.nn.parallel import DistributedDataParallel
 from torch.utils.data import DataLoader, DistributedSampler
 from transformers import AutoTokenizer
+
 from model.model_vlm import MiniMindVLM, VLMConfig
 from dataset.lm_dataset import VLMDataset
-from trainer.trainer_utils import get_lr, Logger, is_main_process, init_distributed_mode, setup_seed, init_vlm_model, vlm_checkpoint, SkipBatchSampler
+from trainer.trainer_utils import (
+    get_lr, Logger, is_main_process, init_distributed_mode, setup_seed,
+    init_vlm_model, vlm_checkpoint, SkipBatchSampler
+)
 
 warnings.filterwarnings('ignore')
+
+
+@torch.inference_mode()
+def evaluate(model, tokenizer, preprocess, args, vlm_config):
+    """
+    用 val 集做 batch 生成式评估：
+    - 输入：user question + <image>
+    - 输出：model.generate 的文本
+    - 保存：[{image, groundtruth, output}, ...] 到 json（不算指标）
+    """
+    if not is_main_process():
+        return
+
+    # unwrap DDP
+    m = model.module if isinstance(model, DistributedDataParallel) else model
+    m.eval()
+
+    val_ds = VLMDataset(
+        args.data_path,
+        args.images_path,
+        tokenizer,
+        preprocess=preprocess,
+        image_special_token=vlm_config.image_special_token,
+        max_length=vlm_config.max_seq_len,
+        split="val",
+        val_ratio=args.val_ratio,
+        split_seed=args.split_seed,
+        return_meta=True,
+    )
+
+    eval_bs = getattr(args, "eval_batch_size", 8)
+    val_loader = DataLoader(
+        val_ds,
+        batch_size=eval_bs,
+        shuffle=False,
+        num_workers=args.num_workers,
+        pin_memory=True
+    )
+
+    os.makedirs(os.path.dirname(args.eval_out_json) or ".", exist_ok=True)
+    results = []
+
+    # tokenizer pad id 兜底（有些 tokenizer 没 pad_token）
+    if tokenizer.pad_token_id is None:
+        tokenizer.pad_token_id = tokenizer.eos_token_id
+
+    do_sample = bool(args.eval_do_sample)
+
+    for idx, batch in enumerate(val_loader):
+        X, Y, loss_mask, pixel_values, meta = batch
+        pixel_values = pixel_values.to(args.device)  # [B, num, 3, H, W]
+
+        questions = meta["question"]       # list[str], len=B
+        gts = meta["groundtruth"]          # list[str], len=B
+        image_names = meta["image"]        # list[str], len=B
+
+        # 构造 batch prompts（只喂 user，并加 generation prompt）
+        prompts = []
+        for q in questions:
+            user_text = q.replace("<image>", m.params.image_special_token)
+            messages = [{"role": "user", "content": user_text}]
+            prompts.append(
+                tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+            )
+
+        inputs = tokenizer(
+            prompts,
+            return_tensors="pt",
+            padding=True,
+            truncation=True,
+        ).to(args.device)
+
+        gen_ids = m.generate(
+            inputs=inputs["input_ids"],
+            attention_mask=inputs.get("attention_mask", None),
+            max_new_tokens=args.eval_max_new_tokens,
+            do_sample=do_sample,
+            top_p=args.eval_top_p,
+            temperature=args.eval_temperature,
+            pad_token_id=tokenizer.pad_token_id,
+            eos_token_id=tokenizer.eos_token_id,
+            pixel_values=pixel_values,
+        )
+
+        # 每条样本的 prompt 长度（padding 后每条不同）
+        if "attention_mask" in inputs:
+            prompt_lens = inputs["attention_mask"].sum(dim=1).tolist()
+        else:
+            prompt_lens = (inputs["input_ids"] != tokenizer.pad_token_id).sum(dim=1).tolist()
+
+        for i in range(gen_ids.size(0)):
+            out_text = tokenizer.decode(gen_ids[i][prompt_lens[i]:], skip_special_tokens=True).strip()
+            results.append({
+                "image": image_names[i],
+                "groundtruth": gts[i],
+                "output": out_text
+            })
+
+        if (idx + 1) % 10 == 0:
+            done = min((idx + 1) * eval_bs, len(val_ds))
+            print(f"[eval] processed {done}/{len(val_ds)}")
+
+    with open(args.eval_out_json, "w", encoding="utf-8") as f:
+        json.dump(results, f, ensure_ascii=False, indent=2)
+
+    print(f"[eval] saved: {args.eval_out_json} (count={len(results)})")
+    # m.train()
 
 
 def train_epoch(epoch, loader, iters, start_step=0, wandb=None):
@@ -29,6 +141,7 @@ def train_epoch(epoch, loader, iters, start_step=0, wandb=None):
         Y = Y.to(args.device)
         loss_mask = loss_mask.to(args.device)
         pixel_values = pixel_values.to(args.device)
+
         lr = get_lr(epoch * iters + step, args.epochs * iters, args.learning_rate)
         for param_group in optimizer.param_groups:
             param_group['lr'] = lr
@@ -60,10 +173,11 @@ def train_epoch(epoch, loader, iters, start_step=0, wandb=None):
             current_loss = loss.item() * args.accumulation_steps
             current_lr = optimizer.param_groups[-1]['lr']
             eta_min = spend_time / (step + 1) * iters // 60 - spend_time // 60
-            
+
             Logger(f'Epoch:[{epoch+1}/{args.epochs}]({step}/{iters}) loss:{current_loss:.6f} lr:{current_lr:.12f} epoch_Time:{eta_min}min:')
-            
-            if wandb: wandb.log({"loss": current_loss, "lr": current_lr, "epoch_Time": eta_min})
+
+            if wandb:
+                wandb.log({"loss": current_loss, "lr": current_lr, "epoch_Time": eta_min})
 
         if (step % args.save_interval == 0 or step == iters - 1) and is_main_process():
             model.eval()
@@ -76,9 +190,9 @@ def train_epoch(epoch, loader, iters, start_step=0, wandb=None):
             clean_state_dict = {
                 key: value for key, value in state_dict.items() if not key.startswith('vision_encoder.')
             }
-            clean_state_dict = {k: v.half().cpu() for k, v in clean_state_dict.items()}  # 半精度保存并移到CPU
+            clean_state_dict = {k: v.half().cpu() for k, v in clean_state_dict.items()}
             torch.save(clean_state_dict, ckp)
-            vlm_checkpoint(vlm_config, weight=args.save_weight, model=model, optimizer=optimizer, 
+            vlm_checkpoint(vlm_config, weight=args.save_weight, model=model, optimizer=optimizer,
                          epoch=epoch, step=step, wandb=wandb, save_dir='../checkpoints', scaler=scaler)
             model.train()
             del state_dict, clean_state_dict
@@ -111,24 +225,37 @@ if __name__ == "__main__":
     parser.add_argument('--from_resume', default=0, type=int, choices=[0, 1], help="是否自动检测&续训（0=否，1=是）")
     parser.add_argument("--use_wandb", action="store_true", help="是否使用wandb")
     parser.add_argument("--wandb_project", type=str, default="MiniMind-V-SFT", help="wandb项目名")
+
+    # ====== 新增：val split & eval输出 ======
+    parser.add_argument("--val_ratio", type=float, default=0.05, help="划分测试集比例（默认5%）")
+    parser.add_argument("--split_seed", type=int, default=42, help="划分train/val的随机种子（保证可复现）")
+    parser.add_argument("--eval_out_json", type=str, default="../out/sft_val_outputs.json", help="评估输出json路径（不计算指标）")
+    parser.add_argument("--eval_batch_size", type=int, default=8, help="评估batch size（越大越快，受显存限制）")
+    parser.add_argument("--eval_max_new_tokens", type=int, default=512)
+    parser.add_argument("--eval_do_sample", type=int, default=0, choices=[0, 1], help="评估时是否采样（0=贪心，1=采样）")
+    parser.add_argument("--eval_temperature", type=float, default=0.7)
+    parser.add_argument("--eval_top_p", type=float, default=0.9)
+    # =====================================
+
     args = parser.parse_args()
 
     # ========== 1. 初始化环境和随机种子 ==========
     local_rank = init_distributed_mode()
-    if dist.is_initialized(): args.device = f"cuda:{local_rank}"
+    if dist.is_initialized():
+        args.device = f"cuda:{local_rank}"
     setup_seed(42 + (dist.get_rank() if dist.is_initialized() else 0))
-    
+
     # ========== 2. 配置目录、模型参数、检查ckp ==========
     os.makedirs(args.save_dir, exist_ok=True)
-    vlm_config = VLMConfig(hidden_size=args.hidden_size, num_hidden_layers=args.num_hidden_layers, 
+    vlm_config = VLMConfig(hidden_size=args.hidden_size, num_hidden_layers=args.num_hidden_layers,
                            max_seq_len=args.max_seq_len, use_moe=bool(args.use_moe))
-    ckp_data = vlm_checkpoint(vlm_config, weight=args.save_weight, save_dir='../checkpoints') if args.from_resume==1 else None
-    
+    ckp_data = vlm_checkpoint(vlm_config, weight=args.save_weight, save_dir='../checkpoints') if args.from_resume == 1 else None
+
     # ========== 3. 设置混合精度 ==========
     device_type = "cuda" if "cuda" in args.device else "cpu"
     dtype = torch.bfloat16 if args.dtype == "bfloat16" else torch.float16
     autocast_ctx = nullcontext() if device_type == "cpu" else torch.cuda.amp.autocast(dtype=dtype)
-    
+
     # ========== 4. 配wandb ==========
     wandb = None
     if args.use_wandb and is_main_process():
@@ -137,17 +264,23 @@ if __name__ == "__main__":
         resume = 'must' if wandb_id else None
         wandb_run_name = f"MiniMind-V-SFT-Epoch-{args.epochs}-BatchSize-{args.batch_size}-LearningRate-{args.learning_rate}"
         wandb.init(project=args.wandb_project, name=wandb_run_name, id=wandb_id, resume=resume)
-    
+
     # ========== 5. 定义模型、数据、优化器 ==========
-    model, tokenizer, preprocess = init_vlm_model(vlm_config, from_weight=args.from_weight, 
-                                                   device=args.device)
-    train_ds = VLMDataset(args.data_path, args.images_path, tokenizer, preprocess=preprocess,
-                          image_special_token=vlm_config.image_special_token,
-                          max_length=vlm_config.max_seq_len)
+    model, tokenizer, preprocess = init_vlm_model(vlm_config, from_weight=args.from_weight, device=args.device)
+
+    # 训练集：95%
+    train_ds = VLMDataset(
+        args.data_path, args.images_path, tokenizer, preprocess=preprocess,
+        image_special_token=vlm_config.image_special_token,
+        max_length=vlm_config.max_seq_len,
+        split="train", val_ratio=args.val_ratio, split_seed=args.split_seed,
+        return_meta=False
+    )
+
     train_sampler = DistributedSampler(train_ds) if dist.is_initialized() else None
     scaler = torch.cuda.amp.GradScaler(enabled=(args.dtype == 'float16'))
     optimizer = optim.AdamW(model.parameters(), lr=args.learning_rate)
-    
+
     # ========== 6. 从ckp恢复状态 ==========
     start_epoch, start_step = 0, 0
     if ckp_data:
@@ -156,20 +289,32 @@ if __name__ == "__main__":
         scaler.load_state_dict(ckp_data['scaler'])
         start_epoch = ckp_data['epoch']
         start_step = ckp_data.get('step', 0)
-    
+
     # ========== 7. DDP包模型 ==========
     if dist.is_initialized():
         model._ddp_params_and_buffers_to_ignore = {"pos_cis"}
         model = DistributedDataParallel(model, device_ids=[local_rank])
-    
+
     # ========== 8. 开始训练 ==========
     for epoch in range(start_epoch, args.epochs):
         train_sampler and train_sampler.set_epoch(epoch)
-        if epoch == start_epoch and start_step > 0: # 第一个epoch且存在检查点
+        if epoch == start_epoch and start_step > 0:
             batch_sampler = SkipBatchSampler(train_sampler or range(len(train_ds)), args.batch_size, start_step + 1)
             loader = DataLoader(train_ds, batch_sampler=batch_sampler, num_workers=args.num_workers, pin_memory=True)
             Logger(f'Epoch [{epoch + 1}/{args.epochs}]: 跳过前{start_step}个step，从step {start_step + 1}开始')
             train_epoch(epoch, loader, len(loader) + start_step + 1, start_step, wandb)
-        else: # 默认从头开始
-            loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=(train_sampler is None), sampler=train_sampler, num_workers=args.num_workers, pin_memory=True)
+        else:
+            loader = DataLoader(
+                train_ds,
+                batch_size=args.batch_size,
+                shuffle=(train_sampler is None),
+                sampler=train_sampler,
+                num_workers=args.num_workers,
+                pin_memory=True
+            )
             train_epoch(epoch, loader, len(loader), 0, wandb)
+
+    # ========== 9. 训练结束后评估（只在rank0做） ==========
+    if dist.is_initialized():
+        dist.barrier()
+    evaluate(model, tokenizer, preprocess, args, vlm_config)

@@ -9,3 +9,5 @@ sft_images/
 vision_model/
 __pycache__
 checkpoints/
+simplevqa_images_filtered/
+*.parquet

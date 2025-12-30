@@ -62,8 +62,14 @@ def init_vlm_model(vlm_config, from_weight='pretrain_vlm', tokenizer_path='../mo
     # Pretrain阶段：冻结除 vision_proj 外的所有参数
     if freeze_llm:
         for name, param in model.named_parameters():
-            if 'vision_proj' not in name:
+            # if 'vision_proj' not in name:
+            if 'vision_resampler' not in name:
                 param.requires_grad = False
+    
+    # 当前注入方案不使用vision_proj(否则ddp会报错unused parameter)
+    for name, param in model.named_parameters():
+        if 'vision_proj' in name:
+            param.requires_grad = False
     
     # 默认全参训练时的可选配置（已注释）
     # # 只解冻注意力机制中的投影层参数

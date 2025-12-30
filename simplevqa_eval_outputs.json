@@ -1,0 +1,1357 @@
+[
+  {
+    "image": "simplevqa_00000000.jpg",
+    "groundtruth": "钢筋网",
+    "output": "图片中的物体是一块木制的木头，上面有木头。"
+  },
+  {
+    "image": "simplevqa_00000001.jpg",
+    "groundtruth": "南开大学主楼",
+    "output": "图片中的建筑是一座高大的大教堂，位于一座砖砌建筑物前面。"
+  },
+  {
+    "image": "simplevqa_00000002.jpg",
+    "groundtruth": "克利尔沃特湖",
+    "output": "图片中湖泊的名字是“塔”（Tanze）。"
+  },
+  {
+    "image": "simplevqa_00000003.jpg",
+    "groundtruth": "啤酒",
+    "output": "图中的女人手里拿着啤酒。"
+  },
+  {
+    "image": "simplevqa_00000004.jpg",
+    "groundtruth": "尼古拉二世 (俄罗斯)",
+    "output": "照片中左边的人是一名身穿西装的男子。"
+  },
+  {
+    "image": "simplevqa_00000005.jpg",
+    "groundtruth": "凤头卡拉鹰",
+    "output": "图片中的鸟是一只红白相间的黑色大鸟。"
+  },
+  {
+    "image": "simplevqa_00000006.jpg",
+    "groundtruth": "臬玻穆的若望",
+    "output": "图中的雕像人物是一头龙骨雕塑。"
+  },
+  {
+    "image": "simplevqa_00000007.jpg",
+    "groundtruth": "喀尔巴阡国家公园",
+    "output": "图片中展示的国家公园是一个国家公园。"
+  },
+  {
+    "image": "simplevqa_00000008.jpg",
+    "groundtruth": "燕子堡（Ла?сточкино гнездо?）",
+    "output": "图片中的建筑是一座城堡，它位于一个大型的楼梯上。"
+  },
+  {
+    "image": "simplevqa_00000009.jpg",
+    "groundtruth": "国王十字火车站（King's Cross Railway Station）",
+    "output": "图片中的火车站坐落在一个大型建筑物或桥下，可能是机场、火车站或公共运输中心。"
+  },
+  {
+    "image": "simplevqa_00000010.jpg",
+    "groundtruth": "冲浪",
+    "output": "图片中进行的运动是一群人在一个水边进行的冲浪。"
+  },
+  {
+    "image": "simplevqa_00000011.jpg",
+    "groundtruth": "造纸胡蜂",
+    "output": "图片中展示的昆虫是一只蜻蜓。"
+  },
+  {
+    "image": "simplevqa_00000012.jpg",
+    "groundtruth": "八坂塔",
+    "output": "图片中可以看到的塔叫做“塔”或“塔”，是塔楼建筑的一部分。"
+  },
+  {
+    "image": "simplevqa_00000013.jpg",
+    "groundtruth": "深圳市",
+    "output": "图片中可以看到一座城市，它位于一条城市的中间位置，靠近建筑物的中心。"
+  },
+  {
+    "image": "simplevqa_00000014.jpg",
+    "groundtruth": "地中海松",
+    "output": "图片中最高的树是紫色的。"
+  },
+  {
+    "image": "simplevqa_00000015.jpg",
+    "groundtruth": "非洲草原象",
+    "output": "图中的动物是一头大象。"
+  },
+  {
+    "image": "simplevqa_00000016.jpg",
+    "groundtruth": "俄罗斯国家百货商场",
+    "output": "图片中展示的是一座大型建筑，它有大型的摩天大楼、商店、广告牌、一排排橱柜和各种建筑物，这些都是建筑物外墙的组成部分。"
+  },
+  {
+    "image": "simplevqa_00000017.jpg",
+    "groundtruth": "黑眶蟾蜍",
+    "output": "图片中的动物是一只小青蛙。"
+  },
+  {
+    "image": "simplevqa_00000018.jpg",
+    "groundtruth": "奥利特（Olite）",
+    "output": "图片中城市的特点是一座老式建筑，有几座桥梁，还有一些柱子。"
+  },
+  {
+    "image": "simplevqa_00000019.jpg",
+    "groundtruth": "大红蛱蝶",
+    "output": "图片中的蝴蝶是白色的。"
+  },
+  {
+    "image": "simplevqa_00000020.jpg",
+    "groundtruth": "北欧花楸",
+    "output": "图片中展示的植物是一棵红色的果树。"
+  },
+  {
+    "image": "simplevqa_00000021.jpg",
+    "groundtruth": "水粉杯伞",
+    "output": "图片中的真菌是褐色，有不同的颜色。"
+  },
+  {
+    "image": "simplevqa_00000022.jpg",
+    "groundtruth": "拉科鲁尼亚市政厅",
+    "output": "图中的建筑物是一座高大的钟楼。"
+  },
+  {
+    "image": "simplevqa_00000023.jpg",
+    "groundtruth": "红点豆粉蝶（Colias croceus）",
+    "output": "图片中的蝴蝶是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000024.jpg",
+    "groundtruth": "罗讷河上的星夜",
+    "output": "图中的男子是一位女士，她站在一座古老的湖边，拿着一把黑色铅笔，在黑色背景中可以看到一座桥。"
+  },
+  {
+    "image": "simplevqa_00000025.jpg",
+    "groundtruth": "白斑草原毛虫",
+    "output": "图片中的昆虫是一只黄色、红色或粉红色的小白花。"
+  },
+  {
+    "image": "simplevqa_00000026.jpg",
+    "groundtruth": "基辅站",
+    "output": "图片中展示的是一间大型建筑物，里面有多个车厢，其中一些位于建筑物旁边，其他的则在中间。"
+  },
+  {
+    "image": "simplevqa_00000027.jpg",
+    "groundtruth": "多米诺巧克力",
+    "output": "图片中的甜点叫做巧克力蛋糕。"
+  },
+  {
+    "image": "simplevqa_00000028.jpg",
+    "groundtruth": "石竹花",
+    "output": "图片中的花卉是一朵花。"
+  },
+  {
+    "image": "simplevqa_00000029.jpg",
+    "groundtruth": "国际空间站",
+    "output": "图片中拍摄的是一个放映在天空中的大型火车，这表明它位于航天飞机的上方。"
+  },
+  {
+    "image": "simplevqa_00000030.jpg",
+    "groundtruth": "瓦卢斯",
+    "output": "图中的雕像是一座城市，它被描述为一个古董或艺术设计师。"
+  },
+  {
+    "image": "simplevqa_00000031.jpg",
+    "groundtruth": "HVB塔",
+    "output": "图片中右侧的高楼是高耸的，很可能是高楼。"
+  },
+  {
+    "image": "simplevqa_00000032.jpg",
+    "groundtruth": "华威城堡",
+    "output": "图中的建筑物是一座城堡，它位于一个美丽的园林或田园诗般的自然环境中。"
+  },
+  {
+    "image": "simplevqa_00000033.jpg",
+    "groundtruth": "棕胸佛法僧",
+    "output": "图片中的鸟是一只红白相间的黑色鸟，它脸上带着金色的吊腿。"
+  },
+  {
+    "image": "simplevqa_00000034.jpg",
+    "groundtruth": "红珠凤蝶",
+    "output": "图片中的猕熊是黑白相间的。"
+  },
+  {
+    "image": "simplevqa_00000035.jpg",
+    "groundtruth": "旧金山-奥克兰海湾大桥",
+    "output": "图片中的桥梁是一个城市交通，有许多桥梁和桥梁。"
+  },
+  {
+    "image": "simplevqa_00000036.jpg",
+    "groundtruth": "栗树",
+    "output": "图片中的风景是一片郁郁葱葱的绿色和黄叶。"
+  },
+  {
+    "image": "simplevqa_00000037.jpg",
+    "groundtruth": "蝶形锦斑蛾",
+    "output": "图片中的昆虫是一只大黑色黑色蝴蝶。"
+  },
+  {
+    "image": "simplevqa_00000038.jpg",
+    "groundtruth": "ChME3型柴油机车",
+    "output": "图片中的机车是一列客运列车，有铁路轨道和一条行人道。"
+  },
+  {
+    "image": "simplevqa_00000039.jpg",
+    "groundtruth": "锁瑚菌",
+    "output": "图片中的真菌是金合欢，有不同的名称。"
+  },
+  {
+    "image": "simplevqa_00000040.jpg",
+    "groundtruth": "“诺格德”钞票",
+    "output": "图中的钞票是由两个英国国旗组成的，第一个英国国旗位于第二个英国国旗下，第二个英国国旗则在第一个英国国旗中央。"
+  },
+  {
+    "image": "simplevqa_00000041.jpg",
+    "groundtruth": "欧洲山毛榉（Fagus sylvatica）",
+    "output": "图片中的植物是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000042.jpg",
+    "groundtruth": "埃德·沃尔什",
+    "output": "图片中的棒球运动员是杰克·克莱普顿。"
+  },
+  {
+    "image": "simplevqa_00000043.jpg",
+    "groundtruth": "佩特拉·克林格勒",
+    "output": "图中的运动员是一名女子，她在跳台上表演跳跃和扭动。"
+  },
+  {
+    "image": "simplevqa_00000044.jpg",
+    "groundtruth": "家猫（Felis silvestris catus）",
+    "output": "图片中的哺乳动物是猫。"
+  },
+  {
+    "image": "simplevqa_00000045.jpg",
+    "groundtruth": "埃莱娜·迪特里厄",
+    "output": "图中的男子是一位穿着红色衬衫和黑色皮鞋的妇女。"
+  },
+  {
+    "image": "simplevqa_00000046.jpg",
+    "groundtruth": "黎塞留",
+    "output": "图中的人物是骑士，他正拿着一根长杆，站在左边。"
+  },
+  {
+    "image": "simplevqa_00000047.jpg",
+    "groundtruth": "Zwei Pferde für Münster",
+    "output": "图片中的雕塑名称是马术。"
+  },
+  {
+    "image": "simplevqa_00000048.jpg",
+    "groundtruth": "棘冠螺",
+    "output": "图片中的动物是一头黑色的毛色，有五头长着黑色头、黑色腹部和白色腰部。"
+  },
+  {
+    "image": "simplevqa_00000049.jpg",
+    "groundtruth": "Amiga 1000",
+    "output": "图片中的计算机型号是一台平板电脑，它被设计成可以接近屏幕。"
+  },
+  {
+    "image": "simplevqa_00000050.jpg",
+    "groundtruth": "彼得大帝青铜骑士像",
+    "output": "图中的雕塑是一座大型的马，上面有许多马。"
+  },
+  {
+    "image": "simplevqa_00000051.jpg",
+    "groundtruth": "Ron Zacapa",
+    "output": "图片中的酒的品牌是英格兰。"
+  },
+  {
+    "image": "simplevqa_00000052.jpg",
+    "groundtruth": "青粉蝶",
+    "output": "图片中的蝴蝶叫做花蝴蝶。"
+  },
+  {
+    "image": "simplevqa_00000053.jpg",
+    "groundtruth": "银杏",
+    "output": "图片中的树叶是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000054.jpg",
+    "groundtruth": "白额高脚蛛",
+    "output": "图片中的蜘蛛是大多数蜘蛛。"
+  },
+  {
+    "image": "simplevqa_00000055.jpg",
+    "groundtruth": "红口蛙螺",
+    "output": "图片中的贝壳是白色的。"
+  },
+  {
+    "image": "simplevqa_00000056.jpg",
+    "groundtruth": "威廉·布劳",
+    "output": "图片的制作者是一名手持地图的年轻人，他正准备抓住一个地图并抓住一个地图。"
+  },
+  {
+    "image": "simplevqa_00000057.jpg",
+    "groundtruth": "费利佩王子科学博物馆",
+    "output": "图片中有一个巨大的玻璃门，位于一座建筑物前。"
+  },
+  {
+    "image": "simplevqa_00000058.jpg",
+    "groundtruth": "缪尔平面图（Murerplan）",
+    "output": "图片中的地图的名称是“城市”，它位于一座城市中央，是城市景观中的一部分。"
+  },
+  {
+    "image": "simplevqa_00000059.jpg",
+    "groundtruth": "冯维金站",
+    "output": "图中的地铁站似乎是一个城市广场或公共广场。"
+  },
+  {
+    "image": "simplevqa_00000060.jpg",
+    "groundtruth": "棘蛙螺",
+    "output": "图片中的贝壳是白色的。"
+  },
+  {
+    "image": "simplevqa_00000061.jpg",
+    "groundtruth": "暮眼蝶",
+    "output": "图片中的蝴蝶是白色的。"
+  },
+  {
+    "image": "simplevqa_00000062.jpg",
+    "groundtruth": "黎明寺",
+    "output": "图中的寺庙叫做塔楼，有许多其他的建筑物和建筑物。"
+  },
+  {
+    "image": "simplevqa_00000063.jpg",
+    "groundtruth": "木登城堡",
+    "output": "图中的建筑是一座古老的城堡，有大型的拱形建筑和巨大的建筑物。"
+  },
+  {
+    "image": "simplevqa_00000064.jpg",
+    "groundtruth": "《曝光（“蹲着的人”）》",
+    "output": "图片中的雕塑作品是一个巨大的、黑色的雕塑。"
+  },
+  {
+    "image": "simplevqa_00000065.jpg",
+    "groundtruth": "台黄枯叶蛾",
+    "output": "图片中的蛾子是一头大黑色的黄色蛾。"
+  },
+  {
+    "image": "simplevqa_00000066.jpg",
+    "groundtruth": "紫袖凤凰螺",
+    "output": "图片中的海螺是红色。"
+  },
+  {
+    "image": "simplevqa_00000067.jpg",
+    "groundtruth": "乔治·B·麦克莱伦（George B. McClellan）",
+    "output": "图片中左侧的人物是一个年轻男子，他正坐在一辆白色货车旁边。"
+  },
+  {
+    "image": "simplevqa_00000068.jpg",
+    "groundtruth": "帝王蝾螺",
+    "output": "图片中展示的螺带螺栓是红色的。"
+  },
+  {
+    "image": "simplevqa_00000069.jpg",
+    "groundtruth": "《风山》",
+    "output": "图片中的水彩画的名字是“日出”或“日落”。"
+  },
+  {
+    "image": "simplevqa_00000070.jpg",
+    "groundtruth": "贝伦塔",
+    "output": "图片中所示的建筑是塔楼，有两个古董大型建筑物。"
+  },
+  {
+    "image": "simplevqa_00000071.jpg",
+    "groundtruth": "Spiriferina rostrata",
+    "output": "图中的化石是一颗红白色的白色石头。"
+  },
+  {
+    "image": "simplevqa_00000072.jpg",
+    "groundtruth": "苏利南角蛙",
+    "output": "图片中的动物是一只小黑熊。"
+  },
+  {
+    "image": "simplevqa_00000073.jpg",
+    "groundtruth": "《小狗》（Puppy）",
+    "output": "图片中展示的雕塑作品是“花之舞”。"
+  },
+  {
+    "image": "simplevqa_00000074.jpg",
+    "groundtruth": "康拉德·阿登纳",
+    "output": "图片中的票据上有两张戴着黑色皮带的手提包。"
+  },
+  {
+    "image": "simplevqa_00000075.jpg",
+    "groundtruth": "邦雅曼·孔波雷",
+    "output": "图中的运动员是一名男性，他在体育场上跑着。"
+  },
+  {
+    "image": "simplevqa_00000076.jpg",
+    "groundtruth": "湖侧褶蛙",
+    "output": "图中的青蛙是一只小青蛙。"
+  },
+  {
+    "image": "simplevqa_00000077.jpg",
+    "groundtruth": "巴科罗面具节",
+    "output": "图片中展示的节日是圣诞节。"
+  },
+  {
+    "image": "simplevqa_00000078.jpg",
+    "groundtruth": "浆果鹃",
+    "output": "图片中的树是红色的。"
+  },
+  {
+    "image": "simplevqa_00000079.jpg",
+    "groundtruth": "蛇锁海葵（Anemonia viridis）",
+    "output": "图片中展示的生物是一只巨大的虎鲸鱼。"
+  },
+  {
+    "image": "simplevqa_00000080.jpg",
+    "groundtruth": "克里斯托弗·贝利",
+    "output": "图中的斗篷是用粉红色或绿色粉红色的衣服。"
+  },
+  {
+    "image": "simplevqa_00000081.jpg",
+    "groundtruth": "动态移动钢铁雕塑",
+    "output": "图中的雕塑叫做“塔”，它有三个或多个形状各异的形状。"
+  },
+  {
+    "image": "simplevqa_00000082.jpg",
+    "groundtruth": "稠李巢蛾",
+    "output": "图中的生物是青蛙。"
+  },
+  {
+    "image": "simplevqa_00000083.jpg",
+    "groundtruth": "红足真蝽（Pentatoma rufipes）",
+    "output": "图片中的昆虫是一只大黑色黑色蝴蝶。"
+  },
+  {
+    "image": "simplevqa_00000084.jpg",
+    "groundtruth": "爪哇猫蛛",
+    "output": "图片中的动物是一只红白相间的小黑熊。"
+  },
+  {
+    "image": "simplevqa_00000085.jpg",
+    "groundtruth": "长纺蛛",
+    "output": "图片中蝙蝠是捕食的昆虫。"
+  },
+  {
+    "image": "simplevqa_00000086.jpg",
+    "groundtruth": "Ammonoidea",
+    "output": "图片中的化石是一只小龙。"
+  },
+  {
+    "image": "simplevqa_00000087.jpg",
+    "groundtruth": "象鼻法螺",
+    "output": "图片中展示的物种是巨大的、黑色的大鱼。"
+  },
+  {
+    "image": "simplevqa_00000088.jpg",
+    "groundtruth": "赌城大道",
+    "output": "图片中展示的道路叫做巴士，有许多其他标志和灯光，如轮椅、车头灯和街灯等。"
+  },
+  {
+    "image": "simplevqa_00000089.jpg",
+    "groundtruth": "塞托人",
+    "output": "图片中穿着传统服饰的妇女穿着传统服装。"
+  },
+  {
+    "image": "simplevqa_00000090.jpg",
+    "groundtruth": "保罗·查勒",
+    "output": "图片中的湿壁画是艺术家创作的。"
+  },
+  {
+    "image": "simplevqa_00000091.jpg",
+    "groundtruth": "《查理六世皇帝的神化》",
+    "output": "图片中的湿壁画是大胆的，包括一个大型的棕色大型吊灯和一个巨大的棕色天鹅绒大雕像。"
+  },
+  {
+    "image": "simplevqa_00000092.jpg",
+    "groundtruth": "黄牛",
+    "output": "图中的动物是一只白色的小牛。"
+  },
+  {
+    "image": "simplevqa_00000093.jpg",
+    "groundtruth": "普尔特尼桥",
+    "output": "图片中的桥叫喷泉，一个大型的桥子，两边都是树木。"
+  },
+  {
+    "image": "simplevqa_00000094.jpg",
+    "groundtruth": "丰田陆地巡洋舰",
+    "output": "图像中停泊的车辆是一辆大型红白相间的汽车。"
+  },
+  {
+    "image": "simplevqa_00000095.jpg",
+    "groundtruth": "《尼德兰箴言》",
+    "output": "图中的画像是一个女人坐在一堆旧木桶旁，看起来像是农场或农村地区的一部分。"
+  },
+  {
+    "image": "simplevqa_00000096.jpg",
+    "groundtruth": "锇",
+    "output": "图片中的晶体物质是由钻石和黄色钻石组成。"
+  },
+  {
+    "image": "simplevqa_00000097.jpg",
+    "groundtruth": "圣徒彼得和保罗教堂（Church of St. Apostles Peter and Paul）",
+    "output": "图片中的教堂叫做塔。"
+  },
+  {
+    "image": "simplevqa_00000098.jpg",
+    "groundtruth": "特雷普大楼",
+    "output": "图片中展示的大型建筑物是一个巨大的钟楼，它位于水边。"
+  },
+  {
+    "image": "simplevqa_00000099.jpg",
+    "groundtruth": "斯柯达ChS4-072",
+    "output": "图片中停在火车站的电力机车型号是英国轨道列车。"
+  },
+  {
+    "image": "simplevqa_00000100.jpg",
+    "groundtruth": "玛哈泰寺 (大城府)",
+    "output": "图中的佛头寺是一座佛教寺院，寺院里有两座巨大的建筑。"
+  },
+  {
+    "image": "simplevqa_00000101.jpg",
+    "groundtruth": "NGC 1672",
+    "output": "图片中的星系名称是“塔”，它是银河系中另一个巨大的、由冰和岩石组成的巨大超级星系。"
+  },
+  {
+    "image": "simplevqa_00000102.jpg",
+    "groundtruth": "豺（Cuon alpinus）",
+    "output": "图片中的哺乳动物是两只瞪羚。"
+  },
+  {
+    "image": "simplevqa_00000103.jpg",
+    "groundtruth": "橙眼叶蛙（Agalychnis annae）",
+    "output": "图中的青蛙是一只青蛙。"
+  },
+  {
+    "image": "simplevqa_00000104.jpg",
+    "groundtruth": "《圣本笃的凯旋》",
+    "output": "图片中的天顶湿壁画是一个巨大的圆形或长方形，上面有许多花瓶、碗、柄和装饰性装饰品。"
+  },
+  {
+    "image": "simplevqa_00000105.jpg",
+    "groundtruth": "托氏番红花（Crocus tommasinianus）",
+    "output": "图片中的植物是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000106.jpg",
+    "groundtruth": "柏林火车总站",
+    "output": "图中的车站似乎是繁忙的城市公共交通系统。"
+  },
+  {
+    "image": "simplevqa_00000107.jpg",
+    "groundtruth": "N159星云",
+    "output": "图中的星云是一个巨大的、闪烁的星系。"
+  },
+  {
+    "image": "simplevqa_00000108.jpg",
+    "groundtruth": "本田HR-V",
+    "output": "图片中展示的汽车品牌是美利坚和英国。"
+  },
+  {
+    "image": "simplevqa_00000109.jpg",
+    "groundtruth": "诺格德（Notgeld）",
+    "output": "图中的纸币是白色的。"
+  },
+  {
+    "image": "simplevqa_00000110.jpg",
+    "groundtruth": "克赖斯特彻奇市政厅（Christchurch Town Hall）",
+    "output": "图片中的建筑物是一座印度国旗，上面印着一个白色建筑物。"
+  },
+  {
+    "image": "simplevqa_00000111.jpg",
+    "groundtruth": "石墨",
+    "output": "图像中有一个金属小圆，它被放置在一块砾石上。"
+  },
+  {
+    "image": "simplevqa_00000112.jpg",
+    "groundtruth": "克里特岛",
+    "output": "图片中的沙滩位于一座山的中央。"
+  },
+  {
+    "image": "simplevqa_00000113.jpg",
+    "groundtruth": "史托克",
+    "output": "图片中正在爆发的喷泉叫做大喷泉。"
+  },
+  {
+    "image": "simplevqa_00000114.jpg",
+    "groundtruth": "甜菜根",
+    "output": "图片中的蔬菜是一堆在木桌上，一个大木箱。"
+  },
+  {
+    "image": "simplevqa_00000115.jpg",
+    "groundtruth": "圆抛物面",
+    "output": "图片中展示的几何形状是一个扁平圆形的球。"
+  },
+  {
+    "image": "simplevqa_00000116.jpg",
+    "groundtruth": "柏林电视塔",
+    "output": "图片中右侧的建筑是一个城市。"
+  },
+  {
+    "image": "simplevqa_00000117.jpg",
+    "groundtruth": "铲齿象",
+    "output": "图片中展示的是一只大象，它长有大牙齿。"
+  },
+  {
+    "image": "simplevqa_00000118.jpg",
+    "groundtruth": "慕尼黑奥林匹克体育场",
+    "output": "图中的建筑是一座白色的城市，它被周围的建筑物环绕着。"
+  },
+  {
+    "image": "simplevqa_00000119.jpg",
+    "groundtruth": "热木星",
+    "output": "图片中天文现象是一幅巨大的、黑暗的黑暗景象，这表明天文学家正在观测并研究它们。"
+  },
+  {
+    "image": "simplevqa_00000120.jpg",
+    "groundtruth": "黑水瀑布",
+    "output": "图片中的瀑布名字是“瀑布”，也被称为“小河”或“瀑布”，在那里可以看到一座小山，它就在河边。"
+  },
+  {
+    "image": "simplevqa_00000121.jpg",
+    "groundtruth": "鸡蛋和鹌鹑蛋",
+    "output": "图片中篮子里有一只鸟。"
+  },
+  {
+    "image": "simplevqa_00000122.jpg",
+    "groundtruth": "圣霍安教堂",
+    "output": "图中的建筑是一座古老的城堡，有石墙、石墙和石头。"
+  },
+  {
+    "image": "simplevqa_00000123.jpg",
+    "groundtruth": "硫色绚孔菌（Laetiporus sulphureus）",
+    "output": "图片中的树上有两只黑色和红色的黑色和白色。"
+  },
+  {
+    "image": "simplevqa_00000124.jpg",
+    "groundtruth": "加尔默罗修道院",
+    "output": "图中的修道院叫做“塔”，它位于一个古老的湖泊或河岸上。"
+  },
+  {
+    "image": "simplevqa_00000125.jpg",
+    "groundtruth": "欧洲粉蝶（Pieris brassicae）",
+    "output": "图片中蝴蝶在花上。"
+  },
+  {
+    "image": "simplevqa_00000126.jpg",
+    "groundtruth": "巴德罗达桥",
+    "output": "图片中的桥叫“巴士”，它是铁路标志。"
+  },
+  {
+    "image": "simplevqa_00000127.jpg",
+    "groundtruth": "梅花鹿",
+    "output": "图片中可见的动物是两只鹿。"
+  },
+  {
+    "image": "simplevqa_00000128.jpg",
+    "groundtruth": "氖",
+    "output": "图像中发出的红光充满了。"
+  },
+  {
+    "image": "simplevqa_00000129.jpg",
+    "groundtruth": "日环食",
+    "output": "图片中展示的天体是闪电，有闪烁的光，这是一种特殊的天文现象。闪电是一种强烈的电磁辐射，它能够穿透或反射周围的电磁辐射，使其在宇宙空间中脱离或穿越。闪电的存在表明它具有捕捉到的光和能量，这在天文学中是至关重要的。"
+  },
+  {
+    "image": "simplevqa_00000130.jpg",
+    "groundtruth": "大英博物馆",
+    "output": "图片中的建筑是一座高大的大厅。"
+  },
+  {
+    "image": "simplevqa_00000131.jpg",
+    "groundtruth": "峭壁霸_",
+    "output": "图中的鸟儿是一只红白相间的黑色鸟。"
+  },
+  {
+    "image": "simplevqa_00000132.jpg",
+    "groundtruth": "铜鼓",
+    "output": "图中的乐器是一只胡须龙，它被放置在一块大型圆形的木制雕像上。"
+  },
+  {
+    "image": "simplevqa_00000133.jpg",
+    "groundtruth": "毒蝇伞",
+    "output": "图片中的蘑菇是一只大黑蘑菇。"
+  },
+  {
+    "image": "simplevqa_00000134.jpg",
+    "groundtruth": "罗斯托克发电厂",
+    "output": "图片中的建筑物是一座高大的城市。"
+  },
+  {
+    "image": "simplevqa_00000135.jpg",
+    "groundtruth": "布尔齐城堡",
+    "output": "图片中出现的城堡叫做“塔”或“水泥堡”。"
+  },
+  {
+    "image": "simplevqa_00000136.jpg",
+    "groundtruth": "R136",
+    "output": "图片中的超星团名称是“星云”或“恒星”或“星系”。"
+  },
+  {
+    "image": "simplevqa_00000137.jpg",
+    "groundtruth": "基辅洞窟修道院",
+    "output": "图片中的建筑是一座高耸入云的塔楼，可以看到三座高楼。"
+  },
+  {
+    "image": "simplevqa_00000138.jpg",
+    "groundtruth": "CargoNet 185型列车",
+    "output": "图片中正在驶过的铁路桥。"
+  },
+  {
+    "image": "simplevqa_00000139.jpg",
+    "groundtruth": "东风7C型柴油机车",
+    "output": "图片中的柴油机车型号是红白相间。"
+  },
+  {
+    "image": "simplevqa_00000140.jpg",
+    "groundtruth": "基督城",
+    "output": "图中的酒店外墙是一座大型高楼大厦，周围摆放着各种各样的建筑物。"
+  },
+  {
+    "image": "simplevqa_00000141.jpg",
+    "groundtruth": "达涅莱·伊波利托(Daniele Hypólito)",
+    "output": "图中的运动员是一名女子，她在击球前准备接球。"
+  },
+  {
+    "image": "simplevqa_00000142.jpg",
+    "groundtruth": "金边王宫",
+    "output": "图片中的建筑是一座高耸的巨大钟塔。"
+  },
+  {
+    "image": "simplevqa_00000143.jpg",
+    "groundtruth": "卡久拉霍神庙(Khajuraho)",
+    "output": "图片中的建筑是一座高耸入云的塔楼。"
+  },
+  {
+    "image": "simplevqa_00000144.jpg",
+    "groundtruth": "希尼维尔国家自然公园(Нац_ональний парк _Синевир_ )",
+    "output": "图片中展示的是一座山脉。"
+  },
+  {
+    "image": "simplevqa_00000145.jpg",
+    "groundtruth": "卡普钦桥",
+    "output": "图片中的桥叫“泰迪熊”（Taza de Botor）。"
+  },
+  {
+    "image": "simplevqa_00000146.jpg",
+    "groundtruth": "毗湿奴",
+    "output": "图片中的神像是金色雕像。"
+  },
+  {
+    "image": "simplevqa_00000147.jpg",
+    "groundtruth": "重光葵",
+    "output": "照片中正在签署文件的人是戴着头盔、手套、眼镜和头巾。"
+  },
+  {
+    "image": "simplevqa_00000148.jpg",
+    "groundtruth": "稍来山",
+    "output": "图片中可以看到一个女人和一个男人站在山坡上，两人都拿着棕榈树。"
+  },
+  {
+    "image": "simplevqa_00000149.jpg",
+    "groundtruth": "阿谢什波克山岳",
+    "output": "图中的山岳是一座山，它位于一条被雪覆盖的山坡上。"
+  },
+  {
+    "image": "simplevqa_00000150.jpg",
+    "groundtruth": "德斯纳河",
+    "output": "图片中的河流叫做大湖，有一些其他水源如田野、灌木丛和山坡。"
+  },
+  {
+    "image": "simplevqa_00000151.jpg",
+    "groundtruth": "豚尾狒狒",
+    "output": "图片中展示的动物是一只大象。"
+  },
+  {
+    "image": "simplevqa_00000152.jpg",
+    "groundtruth": "地鬣蜥",
+    "output": "图中的动物是一只白色鳄鱼，有长长的脖子和两只鳄鱼。"
+  },
+  {
+    "image": "simplevqa_00000153.jpg",
+    "groundtruth": "《哀悼基督的死亡》",
+    "output": "图中的艺术作品是一幅描绘一群人在一座古老建筑物前面拍照的壁画。"
+  },
+  {
+    "image": "simplevqa_00000154.jpg",
+    "groundtruth": "匈牙利的圣依撒伯尔(_rpád-házi Szent Erzsébet)",
+    "output": "图中的圣人是一位教堂上的老人。"
+  },
+  {
+    "image": "simplevqa_00000155.jpg",
+    "groundtruth": "银色频率(Silberne Frequenz)",
+    "output": "图中的雕塑叫做“塔”，它有三个或多个形状各异的形状。"
+  },
+  {
+    "image": "simplevqa_00000156.jpg",
+    "groundtruth": "迈希夫四号",
+    "output": "图片中的邮轮名称是“泰迪熊”。"
+  },
+  {
+    "image": "simplevqa_00000157.jpg",
+    "groundtruth": "圣伊莎贝尔剧院(Teatro de Santa Isabel)",
+    "output": "图片中的建筑是一间大型的客厅，里面摆满了各式各样的吊灯。"
+  },
+  {
+    "image": "simplevqa_00000158.jpg",
+    "groundtruth": "高雄流行音乐中心",
+    "output": "图像中有一个巨大的玻璃门，位于水边。"
+  },
+  {
+    "image": "simplevqa_00000159.jpg",
+    "groundtruth": "尼格拉城门",
+    "output": "图片中的建筑是一座城堡，它位于一个大型的摩托车、一座古老的城堡和一座宫殿前。"
+  },
+  {
+    "image": "simplevqa_00000160.jpg",
+    "groundtruth": "紫葡萄玛瑙玉髓",
+    "output": "图片中的石头被放置在一个木制镜子里。"
+  },
+  {
+    "image": "simplevqa_00000161.jpg",
+    "groundtruth": "番木瓜",
+    "output": "图片中展示的水果是一块放满香蕉的大桔子。"
+  },
+  {
+    "image": "simplevqa_00000162.jpg",
+    "groundtruth": "草纹枯叶蛾（Euthrix potatoria）",
+    "output": "图片中的昆虫是一只青蛙。"
+  },
+  {
+    "image": "simplevqa_00000163.jpg",
+    "groundtruth": "湿婆神",
+    "output": "图中的小孩装扮成了扎着红色的长发。"
+  },
+  {
+    "image": "simplevqa_00000164.jpg",
+    "groundtruth": "落羽杉(Taxódium dístichum)",
+    "output": "图片中的树木是一座红色高山，上面有许多树叶。"
+  },
+  {
+    "image": "simplevqa_00000165.jpg",
+    "groundtruth": "欧洲黑木耳（Auricularia auricula-judae）",
+    "output": "图片中的真菌是螺旋体。"
+  },
+  {
+    "image": "simplevqa_00000166.jpg",
+    "groundtruth": "巴拿马运河公司",
+    "output": "图中的债券是由一家公司发行的。"
+  },
+  {
+    "image": "simplevqa_00000167.jpg",
+    "groundtruth": "EMD SD75I 5690",
+    "output": "图片中有两列火车，一列靠近铁轨，另一列靠近图片中的一列。"
+  },
+  {
+    "image": "simplevqa_00000168.jpg",
+    "groundtruth": "Max Niedermeier",
+    "output": "图中的运动员是一名男性，他在滑雪板上行走，从他的滑雪板上滑下来。"
+  },
+  {
+    "image": "simplevqa_00000169.jpg",
+    "groundtruth": "北美枫香树",
+    "output": "图片中的果实是由青苹果树和一棵大树组成，也被称为“棕榈树”。"
+  },
+  {
+    "image": "simplevqa_00000170.jpg",
+    "groundtruth": "塞图巴尔耶稣修道院(Monastery of Jesus of Setúbal)",
+    "output": "图中的修道院叫做教堂。"
+  },
+  {
+    "image": "simplevqa_00000171.jpg",
+    "groundtruth": "威廉皇帝纪念堡",
+    "output": "图中的座位牌出自皇家纸牌。"
+  },
+  {
+    "image": "simplevqa_00000172.jpg",
+    "groundtruth": "叶卡捷琳堡歌剧芭蕾舞剧院(Екатеринбургский театр оперы и балета)",
+    "output": "图片中的建筑是一座高大的钟楼。"
+  },
+  {
+    "image": "simplevqa_00000173.jpg",
+    "groundtruth": "Durman Hill",
+    "output": "图中的山叫山。"
+  },
+  {
+    "image": "simplevqa_00000174.jpg",
+    "groundtruth": "堆心菊",
+    "output": "图片中的植物名称是花。"
+  },
+  {
+    "image": "simplevqa_00000175.jpg",
+    "groundtruth": "榕叶毛茛",
+    "output": "图片中的植物是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000176.jpg",
+    "groundtruth": "第一次世界大战",
+    "output": "图中的纪念碑是一座大型的铁塔或铁轨，在这座建筑物上俯瞰着大地。"
+  },
+  {
+    "image": "simplevqa_00000177.jpg",
+    "groundtruth": "《空降》(Airborne)",
+    "output": "图中的艺术装置是一座大型建筑，它有大型的橱柜、一个圆柜和一个圆形柜子。"
+  },
+  {
+    "image": "simplevqa_00000178.jpg",
+    "groundtruth": "金晶体",
+    "output": "图片中展示的是一只金色金色手提箱，它被放置在一张木制长椅上。"
+  },
+  {
+    "image": "simplevqa_00000179.jpg",
+    "groundtruth": "尼村落",
+    "output": "图片中展示的是一座山，它位于一座山的边缘。"
+  },
+  {
+    "image": "simplevqa_00000180.jpg",
+    "groundtruth": "杰先卡站",
+    "output": "图像中有几辆车，其中一个在草地上，另一个在天空中，还有一个树旁。"
+  },
+  {
+    "image": "simplevqa_00000181.jpg",
+    "groundtruth": "玛丽大道",
+    "output": "图片中的道路名称是一条长满树的黄道路。"
+  },
+  {
+    "image": "simplevqa_00000182.jpg",
+    "groundtruth": "曼荼罗",
+    "output": "图片中的艺术作品是一张方格地图，上面有许多花瓶和花瓶。它被放置在一排围栏中，其中一把椅子靠近左侧边缘，另一把则位于右侧。这种布置和色彩组合创造了一个有趣的视觉效果。"
+  },
+  {
+    "image": "simplevqa_00000183.jpg",
+    "groundtruth": "杜尔噶",
+    "output": "图片中的神像是印度教神像。"
+  },
+  {
+    "image": "simplevqa_00000184.jpg",
+    "groundtruth": "杰梅尔吉石",
+    "output": "图片中的地标是一座山，它位于一个美丽的山脉中央，上面覆盖着树木。"
+  },
+  {
+    "image": "simplevqa_00000185.jpg",
+    "groundtruth": "德国国会大厦",
+    "output": "图像中有一个巨大的建筑，可能是城市。"
+  },
+  {
+    "image": "simplevqa_00000186.jpg",
+    "groundtruth": "紫蜡蘑(Laccaria amethystina)",
+    "output": "图片中的蘑菇叫做“黑蘑”，也被称为“蘑菇”，是树上一种常见的类型的蘑菇。它是大型多年生的蘑菇，长有白色、蓝色和橙色条纹，形状像螺旋状的蘑菇。黑褐褐褐色褐色褐色褐色褐色褐色褐色褐色褐色褐色褐色褐色褐色"
+  },
+  {
+    "image": "simplevqa_00000187.jpg",
+    "groundtruth": "埃及圣_（Threskiornis aethiopicus）",
+    "output": "图片中的鸟是一只红白相间的黑色大鸟。"
+  },
+  {
+    "image": "simplevqa_00000188.jpg",
+    "groundtruth": "港铁巴士K75P线",
+    "output": "图中停泊的巴士所属的巴士路线是沿路，这意味着巴士是从车站或停车场出发的，因为它位于巴士站附近。"
+  },
+  {
+    "image": "simplevqa_00000189.jpg",
+    "groundtruth": "《在风中》(In The Wind)",
+    "output": "图中的雕塑作品叫做“双翼雕像”。"
+  },
+  {
+    "image": "simplevqa_00000190.jpg",
+    "groundtruth": "钩卷云",
+    "output": "图片中的云由白色的云层组成。"
+  },
+  {
+    "image": "simplevqa_00000191.jpg",
+    "groundtruth": "锡石",
+    "output": "图片中的矿物是一块金属矿石。"
+  },
+  {
+    "image": "simplevqa_00000192.jpg",
+    "groundtruth": "罂粟花",
+    "output": "图中的花是红色的。"
+  },
+  {
+    "image": "simplevqa_00000193.jpg",
+    "groundtruth": "圣母院",
+    "output": "图片中的建筑是一座大教堂。"
+  },
+  {
+    "image": "simplevqa_00000194.jpg",
+    "groundtruth": "阿姆鲁姆风车",
+    "output": "图片中展示的是一座木制建筑，它被修建成一个大型的涂鸦，位于天空中。"
+  },
+  {
+    "image": "simplevqa_00000195.jpg",
+    "groundtruth": "丁扬迪瀑布（Dynjandi）",
+    "output": "图片中的瀑布叫做“瀑布”或“大瀑布”。"
+  },
+  {
+    "image": "simplevqa_00000196.jpg",
+    "groundtruth": "多姆山",
+    "output": "图片中可以看到的山是山脉，有山的存在。"
+  },
+  {
+    "image": "simplevqa_00000197.jpg",
+    "groundtruth": "星轨",
+    "output": "图像中天空中的弧形线条，是大型水体或海洋，是海洋、岩石和海滩。"
+  },
+  {
+    "image": "simplevqa_00000198.jpg",
+    "groundtruth": "瀑布",
+    "output": "图中的地理景观是一座瀑布，位于一个山脉的岩石地带上。"
+  },
+  {
+    "image": "simplevqa_00000199.jpg",
+    "groundtruth": "欧克耶韦自然保护区",
+    "output": "图片拍摄的是一座名为“日出”的山脉，这是一个令人叹为观止的景观。"
+  },
+  {
+    "image": "simplevqa_00000200.jpg",
+    "groundtruth": "阿德里安风车",
+    "output": "图中的风车名字叫卡尔，它是一个美丽的古董船，是游人用其独木舟或长船的典型代表。"
+  },
+  {
+    "image": "simplevqa_00000201.jpg",
+    "groundtruth": "普斯科夫克罗姆城堡",
+    "output": "图中的城堡叫做“塔楼”（Louvre），这是一个古老的建筑，位于水泥城堡和宗教城堡之间。"
+  },
+  {
+    "image": "simplevqa_00000202.jpg",
+    "groundtruth": "奥斯沃尔海事博物馆",
+    "output": "图中的博物馆叫做“泥土”或“木桩”。"
+  },
+  {
+    "image": "simplevqa_00000203.jpg",
+    "groundtruth": "《金酒小巷》",
+    "output": "这幅图像的特色是一幅画，一群人在街道旁的摩天大楼旁。"
+  },
+  {
+    "image": "simplevqa_00000204.jpg",
+    "groundtruth": "《加布里埃尔·科特》",
+    "output": "这幅图像的特点是一头长发。"
+  },
+  {
+    "image": "simplevqa_00000205.jpg",
+    "groundtruth": "《国民议会》",
+    "output": "这幅画的主角是一位男人，他站在一间宽敞的房间里，享受着一场戏剧表演。"
+  },
+  {
+    "image": "simplevqa_00000206.jpg",
+    "groundtruth": "圣洛伦茨教堂（St. Lorenz Church）",
+    "output": "图片中展示的是一座教堂。"
+  },
+  {
+    "image": "simplevqa_00000207.jpg",
+    "groundtruth": "蒙特利尔圣母圣殿",
+    "output": "图片中显示的建筑是一座大教堂，位于一座城市中心。"
+  },
+  {
+    "image": "simplevqa_00000208.jpg",
+    "groundtruth": "北方塘鹅",
+    "output": "图片中出现的鸟类是鸭子。"
+  },
+  {
+    "image": "simplevqa_00000209.jpg",
+    "groundtruth": "羊驼",
+    "output": "图中的动物是一只白色的小羊。"
+  },
+  {
+    "image": "simplevqa_00000210.jpg",
+    "groundtruth": "猎豹",
+    "output": "图片中的动物是一只小型长颈鹿。"
+  },
+  {
+    "image": "simplevqa_00000211.jpg",
+    "groundtruth": "Fulguropsis radula",
+    "output": "图片中展示的动物壳是一个黑色透明的黑色透明塑料壳。"
+  },
+  {
+    "image": "simplevqa_00000212.jpg",
+    "groundtruth": "金黄蜘蛛螺",
+    "output": "图片中的生物是一头小蛮人。"
+  },
+  {
+    "image": "simplevqa_00000213.jpg",
+    "groundtruth": "骆驼螺",
+    "output": "图片中的生物是一头小虎。"
+  },
+  {
+    "image": "simplevqa_00000214.jpg",
+    "groundtruth": "维那斯骨螺",
+    "output": "图片中的动物是一头小虎。"
+  },
+  {
+    "image": "simplevqa_00000215.jpg",
+    "groundtruth": "开普梅灯塔(Cape May Lighthouse)",
+    "output": "照片中的灯塔是塔。"
+  },
+  {
+    "image": "simplevqa_00000216.jpg",
+    "groundtruth": "卡尔亲王宫",
+    "output": "图中的建筑物是一座红砖建筑。"
+  },
+  {
+    "image": "simplevqa_00000217.jpg",
+    "groundtruth": "史费拉裂谷（Silfra）",
+    "output": "图中的裂谷叫做泥土，有五个不同形状和大小的混凝土。"
+  },
+  {
+    "image": "simplevqa_00000218.jpg",
+    "groundtruth": "议会旧址国家公园(_ingvellir)",
+    "output": "图片中的地点是一座山，它位于一条石阶上。"
+  },
+  {
+    "image": "simplevqa_00000219.jpg",
+    "groundtruth": "丁格尔灯塔",
+    "output": "照片中的灯塔是个城市。"
+  },
+  {
+    "image": "simplevqa_00000220.jpg",
+    "groundtruth": "菊科",
+    "output": "图片中的植物科植物是一朵黄色的花。"
+  },
+  {
+    "image": "simplevqa_00000221.jpg",
+    "groundtruth": "圣诞玫瑰（黑根铁筷子）",
+    "output": "图片中的植物是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000222.jpg",
+    "groundtruth": "大星芹（Astrantia major）",
+    "output": "图片中的植物是白色的。"
+  },
+  {
+    "image": "simplevqa_00000223.jpg",
+    "groundtruth": "萱草",
+    "output": "图片中的植物是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000224.jpg",
+    "groundtruth": "大刺芹（Eryngium giganteum）",
+    "output": "图片中的植物是黄色的。"
+  },
+  {
+    "image": "simplevqa_00000225.jpg",
+    "groundtruth": "大星芹（Astrantia major）",
+    "output": "图片中的植物是粉红色的，有粉红色的花朵。"
+  },
+  {
+    "image": "simplevqa_00000226.jpg",
+    "groundtruth": "艺术科学城",
+    "output": "图片中的建筑是一个白色大型建筑，周围有树木和建筑物，可能是城市或城镇。"
+  },
+  {
+    "image": "simplevqa_00000227.jpg",
+    "groundtruth": "福尔顿转运中心",
+    "output": "图中的建筑结构属于一座大型建筑。"
+  },
+  {
+    "image": "simplevqa_00000228.jpg",
+    "groundtruth": "L'Umbracle",
+    "output": "图片中的景观走廊叫做“塞尔达”或“塞尔达”，还有其他一些人在场。"
+  },
+  {
+    "image": "simplevqa_00000229.jpg",
+    "groundtruth": "老桥(Ponte Vecchio)",
+    "output": "图片中的桥叫喷泉，在桥上可以看到。"
+  },
+  {
+    "image": "simplevqa_00000230.jpg",
+    "groundtruth": "魁达洛古堡（Craigdarroch Castle）",
+    "output": "图中的建筑物是一座高耸的巨大钟楼，它位于一座建筑物前面。"
+  },
+  {
+    "image": "simplevqa_00000231.jpg",
+    "groundtruth": "德勤大厦(Deloitte)",
+    "output": "图中的建筑物是一座高大的建筑，它位于一个大厦顶部。"
+  },
+  {
+    "image": "simplevqa_00000232.jpg",
+    "groundtruth": "美洲鬣蜥",
+    "output": "图中的动物是一只白色鳄鱼，有长长的脖子和两条腿。"
+  },
+  {
+    "image": "simplevqa_00000233.jpg",
+    "groundtruth": "捷蜥蜴",
+    "output": "图片中的动物是一只小鳄。"
+  },
+  {
+    "image": "simplevqa_00000234.jpg",
+    "groundtruth": "侏儒鳄",
+    "output": "图片中显示的是一只鳄鱼，它在水边行走。"
+  },
+  {
+    "image": "simplevqa_00000235.jpg",
+    "groundtruth": "短角变色龙",
+    "output": "图片中的动物是一只小鳄。"
+  },
+  {
+    "image": "simplevqa_00000236.jpg",
+    "groundtruth": "帕克杂志(Puck)",
+    "output": "图片中杂志的名称是“海军杂志”或“动物博客”。"
+  },
+  {
+    "image": "simplevqa_00000237.jpg",
+    "groundtruth": "圣母玛利亚 (蒙克)",
+    "output": "图中的作品名为《爱》，它是一部老式的古董艺术作品，由一位妇女和一位女孩坐在一张木制长桌旁。"
+  },
+  {
+    "image": "simplevqa_00000238.jpg",
+    "groundtruth": "Shavlinskoe湖",
+    "output": "图中的男子是一名滑雪者。"
+  },
+  {
+    "image": "simplevqa_00000239.jpg",
+    "groundtruth": "大众ID. Buggy",
+    "output": "图片中的车辆是一辆蓝色和绿色的汽车。"
+  },
+  {
+    "image": "simplevqa_00000240.jpg",
+    "groundtruth": "宝马迷你",
+    "output": "图片中汽车的品牌是一辆汽车，它被描述为一辆车。"
+  },
+  {
+    "image": "simplevqa_00000241.jpg",
+    "groundtruth": "斯柯达ChS8-075",
+    "output": "图片中停在火车站的电力机车是一列客运列车。"
+  },
+  {
+    "image": "simplevqa_00000242.jpg",
+    "groundtruth": "劳尔STE4型",
+    "output": "图片中的电车是一辆红色红色双层公共汽车。"
+  },
+  {
+    "image": "simplevqa_00000243.jpg",
+    "groundtruth": "德意志国铁路99.22型蒸汽机车",
+    "output": "图片中的蒸汽机车型号是西门尾铁革。"
+  },
+  {
+    "image": "simplevqa_00000244.jpg",
+    "groundtruth": "土卫八（伊阿珀托斯）",
+    "output": "图像中拍摄的天体是土卫星和月球。"
+  },
+  {
+    "image": "simplevqa_00000245.jpg",
+    "groundtruth": "好奇号",
+    "output": "图像中的探测器是卡尔文·克里斯托尔。"
+  },
+  {
+    "image": "simplevqa_00000246.jpg",
+    "groundtruth": "巴兹·奥尔德林",
+    "output": "图片中的脚印是空的，上面有几颗球。"
+  },
+  {
+    "image": "simplevqa_00000247.jpg",
+    "groundtruth": "火卫一（福波斯）",
+    "output": "图像中的天体是一颗巨大的黑色行星，位于木星轨道附近。"
+  },
+  {
+    "image": "simplevqa_00000248.jpg",
+    "groundtruth": "太阳",
+    "output": "图片中展示的天体是太阳。"
+  },
+  {
+    "image": "simplevqa_00000249.jpg",
+    "groundtruth": "哈勃超深空（HUDF）",
+    "output": "图像中展示的宇宙影像是一个巨大的黑暗空间，周围有大量的星系、行星和其他天体。"
+  },
+  {
+    "image": "simplevqa_00000250.jpg",
+    "groundtruth": "船尾座RS",
+    "output": "图片中的天体是冰，因为它被描述为银河系。"
+  },
+  {
+    "image": "simplevqa_00000251.jpg",
+    "groundtruth": "布雷萨诺内主教座堂",
+    "output": "图片展示的是一个大型客厅，里面有大型的拱形天花板、华丽的壁炉和大钟。"
+  },
+  {
+    "image": "simplevqa_00000252.jpg",
+    "groundtruth": "克拉丽奥保斯特酒店（Clarion Hotel Post）",
+    "output": "图中的建筑物是一座高耸的巨大钟塔。"
+  },
+  {
+    "image": "simplevqa_00000253.jpg",
+    "groundtruth": "埃库莱斯灯塔（Torre de Hércules）",
+    "output": "图中的塔是一个女人，她正站在塔上俯瞰着一座建筑物。"
+  },
+  {
+    "image": "simplevqa_00000254.jpg",
+    "groundtruth": "圣维特朝圣教堂",
+    "output": "图片中描绘的是一座古老的雪屋，它被雪覆盖着。"
+  },
+  {
+    "image": "simplevqa_00000255.jpg",
+    "groundtruth": "柏林音乐厅",
+    "output": "图片中的建筑是一座高大的钟楼。"
+  },
+  {
+    "image": "simplevqa_00000256.jpg",
+    "groundtruth": "孔奇塔·沃斯特",
+    "output": "照片中的表演者是一位女士，她站在舞台上。"
+  },
+  {
+    "image": "simplevqa_00000257.jpg",
+    "groundtruth": "亚兹德火神庙（Atashkadeh-e Yazd）",
+    "output": "图片中建筑物的名称是巴伐利亚式的。"
+  },
+  {
+    "image": "simplevqa_00000258.jpg",
+    "groundtruth": "《正在修理蒸汽泵的发电厂技工》",
+    "output": "照片中的画面是一座城市，它位于一条大海边。"
+  },
+  {
+    "image": "simplevqa_00000259.jpg",
+    "groundtruth": "阿尼瓦灯塔",
+    "output": "图中的男子是一头胡须，站在一间大型的商店里，手里拿着一根香蕉。"
+  },
+  {
+    "image": "simplevqa_00000260.jpg",
+    "groundtruth": "《戴珍珠耳环的少女》",
+    "output": "图片中的画面是一只小鸭子，它站在树枝上，看着周围的鸟儿。"
+  },
+  {
+    "image": "simplevqa_00000261.jpg",
+    "groundtruth": "甜面包山",
+    "output": "图中的山叫伊丽莎白女王伊丽莎白女王"
+  },
+  {
+    "image": "simplevqa_00000262.jpg",
+    "groundtruth": "白象",
+    "output": "图片中的建筑物是一座山，它被描述为一座山脉。"
+  },
+  {
+    "image": "simplevqa_00000263.jpg",
+    "groundtruth": "弗洛伊德贝涅特机场",
+    "output": "图片中的建筑是一棵大树，它位于一个树木附近。"
+  },
+  {
+    "image": "simplevqa_00000264.jpg",
+    "groundtruth": "Sergey Lapushkin",
+    "output": "在2012年国际滑雪联合会世界杯的障碍技巧比赛中，男子扮演着不同的角色。其中一些关键的障碍包括：\n1.身体姿势：男子扮演一个身体上的双手，这有助于在比赛中保持平衡。他穿着舒适的衣服，这有助于保持身体姿势。\n2.手臂的位置：男子扮演一个手臂，他在比赛中的手臂与手臂保持同步。手臂与手臂的位置对保持平衡和"
+  },
+  {
+    "image": "simplevqa_00000265.jpg",
+    "groundtruth": "战争和法律的寓言",
+    "output": "图中的壁画是一只鸟，它站在一根木杆旁，两只鸟都站在树下。"
+  },
+  {
+    "image": "simplevqa_00000266.jpg",
+    "groundtruth": "_荑花序",
+    "output": "图片中展示的是一座城市景观。"
+  },
+  {
+    "image": "simplevqa_00000267.jpg",
+    "groundtruth": "Bocca di Leone",
+    "output": "图片中的雕塑是一只黄色的大白色大鸟。"
+  },
+  {
+    "image": "simplevqa_00000268.jpg",
+    "groundtruth": "环斑海豹",
+    "output": "图中的动物是一只白色小鸭。"
+  },
+  {
+    "image": "simplevqa_00000269.jpg",
+    "groundtruth": "圣维克多教堂",
+    "output": "图片中的教堂有几个重要的特点。"
+  },
+  {
+    "image": "simplevqa_00000270.jpg",
+    "groundtruth": "M1A2",
+    "output": "图片中的白色建筑物是一座高塔，它可以看到三座高楼。"
+  }
+]

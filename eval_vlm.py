@@ -47,6 +47,7 @@ def main():
     streamer = TextStreamer(tokenizer, skip_prompt=True, skip_special_tokens=True)
     # 自动测试image_dir中的所有图像
     prompt = "仔细看一下这张图：\n\n<image>\n\n描述一下这个图像的内容。"
+    # prompt = "Look this photo：\n\n<image>\n\nDescribe the content of this photo."
     for image_file in sorted(os.listdir(args.image_dir)):
         if image_file.lower().endswith(('.png', '.jpg', '.jpeg', '.bmp')):
             setup_seed(2026) # or setup_seed(random.randint(1, 10000))
